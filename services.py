@@ -26,6 +26,7 @@ class DiagnosticEngine:
     REFERENCE_RANGES: Dict[str, ReferenceRange] = {
         "FASTING_GLUCOSE": ReferenceRange(minimum=70.0, maximum=99.0, critical_minimum=45.0, critical_maximum=300.0),
         "HEMOGLOBIN": ReferenceRange(minimum=13.5, maximum=17.5, critical_minimum=7.0, critical_maximum=20.0),
+        "COVID_PCR": ReferenceRange(minimum=0.0,maximum=1.0),
     }
 
     @classmethod
