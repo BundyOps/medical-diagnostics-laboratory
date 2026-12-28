@@ -5,6 +5,9 @@ from models import (
     MetricEvaluation, TestResultMetric, LabTestReport
 )
 
+# Temporary report generation configuration
+# DELETED
+
 class SampleQualityAssessor:
     MIN_REQUIRED_VOLUME_ML = 2.0
 
