@@ -17,9 +17,6 @@ class SampleQualityAssessor:
             sample.status = SampleStatus.REJECTED
             return SampleStatus.REJECTED
 
-        if sample.is_hemolyzed:
-            sample.status = SampleStatus.REJECTED
-            return SampleStatus.REJECTED
 
         sample.status = SampleStatus.ACCEPTED
         return SampleStatus.ACCEPTED
