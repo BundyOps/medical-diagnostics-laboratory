@@ -32,6 +32,7 @@ class DiagnosticEngine:
 # Educational reference range for COVID PCR
 # Not intended for clinical interpretation
         "COVID_PCR": ReferenceRange(minimum=0.0,maximum=1.0),
+        "TSH": ReferenceRange(minimum=0.5, maximum=4.0),
     }
 
     @classmethod
