@@ -6,7 +6,7 @@ from models import (
 )
 
 class SampleQualityAssessor:
-    MIN_REQUIRED_VOLUME_ML = 1.0
+    MIN_REQUIRED_VOLUME_ML = 2.0
 
     @classmethod
     def evaluate_acceptance(cls, sample: BiologicalSample) -> SampleStatus:
